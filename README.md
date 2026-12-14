@@ -2,6 +2,10 @@
 
 One ROS 2 subscriber gets data from a recorder but misses a sensor publishing on the same topic. Which endpoint is incompatible? Feed a single saved `ros2 topic info -v` capture into this offline Python CLI. Inspect each publisher → subscription pair and preview a change without editing a live graph.
 
+[Try the four ROS 2 checks in Colab](https://colab.research.google.com/github/phamthitamtcglll-arch/diffdrive-motion-tests/blob/main/docs/ros2-checks.ipynb) · [Notebook source](https://github.com/phamthitamtcglll-arch/diffdrive-motion-tests/blob/main/docs/ros2-checks.ipynb)
+
+*Chạy thử cả bốn công cụ bằng dữ liệu mẫu, không cần cài ROS.*
+
 ## Chạy nhanh · Tiếng Việt
 
 Từ thư mục repo dùng Python 3.10 trở lên. Không cần ROS để đọc tệp. Ví dụ thứ hai cố ý có một cặp không tương thích nên trả mã 1. Cột preview chỉ cho thấy điều gì có thể thay đổi khi bên nhận chấp nhận BEST_EFFORT. Công cụ không thay đổi thiết lập ROS.
